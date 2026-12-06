@@ -1,4 +1,4 @@
-/* RFL site. Reads /data/league.json (written by the stats bot after every posted game) and renders
+﻿/* RFL site. Reads /data/league.json (written by the stats bot after every posted game) and renders
    every page client-side. No build step, no framework. */
 (() => {
   "use strict";
@@ -218,7 +218,7 @@
       hero = `<section class="gameday pre">
         <div class="gd-top"><span class="gd-pill">★ Season ${L.season}</span><span>Week 1 kicks off soon</span></div>
         <h1 class="gd-title">The road to the<br><em>${esc(L.name)} title</em> starts here</h1>
-        <p class="gd-dek">${D.teams.length} programs. ${confs.length} conferences. Every final lands here with a full box score about a minute after the refs post it.</p>
+        <p class="gd-dek">${D.teams.length} teams. AFC and NFC. Every final lands here with a full box score about a minute after the refs post it.</p>
         <div class="gd-logos">${confs.flatMap((c) => c.teams).map((t, i) => `<a class="gd-chip" href="/team/${t.id}" data-link style="--i:${i}" title="${esc(t.name)}">${mark(t.name, "md")}</a>`).join("")}</div>
         <div class="gd-actions"><a class="gd-btn rp" href="/scores" data-link>See the schedule ${ARW}</a>${L.discord ? `<a class="gd-btn ghost rp" href="#join" id="koJoin">Join the league</a>` : ""}</div>
       </section>`;
